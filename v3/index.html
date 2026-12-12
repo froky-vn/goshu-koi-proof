@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GOSHU KOHSAN — Zero Liquid Discharge, Karesansui &amp; Living Koi Journey</title>
+
+  <!-- Preload Core Original 90° Top-Down Photographic Assets -->
+  <link rel="preload" as="image" href="./assets/karesansui-grain.webp" />
+  <link rel="preload" as="image" href="./assets/koi-sheet.webp" />
+  <link rel="preload" as="image" href="./assets/stream-pebbles.webp" />
+  <link rel="preload" as="image" href="./assets/sanctuary-pond.webp" />
+  <link rel="preload" as="image" href="./assets/zld-materials.webp" />
+
+  <!-- Non-blocking Editorial Serif (Newsreader + Noto Serif) & Geometric Sans (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Noto+Serif+JP:wght@400;500;600&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <!-- ========================================================================
+       UNIFIED FIXED OPTICAL WORLD LAYERS (`pointer-events: none` -> zero UI block)
+       1. #worldCanvas : 3D Karesansui Quartz Sand + Recessed Stream + Koi + Bamboo Pond
+       2. #zldCanvas   : 90° Top-Down 5-Stage ZLD Concrete/Steel Complex & Conduits
+       ======================================================================== -->
+  <canvas id="worldCanvas" class="world-canvas" aria-hidden="true"></canvas>
+  <canvas id="zldCanvas" class="zld-canvas" aria-hidden="true"></canvas>
+
+  <!-- Whisper-Soft Bio-Indicator Telemetry Micro-Pings on Gentle Koi Interaction -->
+  <div id="bioPingLayer" class="bio-ping-layer" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       PERSISTENT ADAPTIVE TOP ARCHITECTURAL HEADER
+       ======================================================================== -->
+  <header class="top-header" id="topHeader">
+    <a href="#top" class="brand-lockup" data-scroll-to="#top">
+      <span class="brand-title">GOSHU KOHSAN</span>
+      <span class="brand-subtitle" data-i18n="brandSub">JAPANESE WATER ENGINEERING • EST. 1971</span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary Navigation">
+      <a href="#zldHeroSection" class="nav-link" data-scroll-to="#zldHeroSection" data-i18n="navZld">ZLD COMPLEX</a>
+      <span class="nav-dot" aria-hidden="true">•</span>
+      <a href="#chapterHeritage" class="nav-link" data-scroll-to="#chapterHeritage" data-i18n="navHeritage">HERITAGE</a>
+      <span class="nav-dot" aria-hidden="true">•</span>
+      <a href="#chapterCycle" class="nav-link" data-scroll-to="#chapterCycle" data-i18n="navCycle">CLOSED-LOOP</a>
+      <span class="nav-dot" aria-hidden="true">•</span>
+      <a href="#chapterSolutions" class="nav-link" data-scroll-to="#chapterSolutions" data-i18n="navSolutions">SOLUTIONS</a>
+      <span class="nav-dot" aria-hidden="true">•</span>
+      <a href="#ourProject" class="nav-link nav-link-accent" data-scroll-to="#ourProject" data-i18n="navProjects">OUR PROJECT</a>
+      <span class="nav-dot" aria-hidden="true">•</span>
+      <a href="#sanctuarySection" class="nav-link" data-scroll-to="#sanctuarySection" data-i18n="navSanctuary">KOI SANCTUARY</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="sound-btn" id="soundToggleBtn" aria-pressed="false" title="Toggle spatial water soundscape">
+        <span class="sound-bars" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </span>
+        <span class="sound-label" id="soundLabel" data-i18n="soundOff">Water Sounds</span>
+      </button>
+
+      <button type="button" class="btn-audit" data-open-modal="audit" data-i18n="btnAudit">REQUEST AUDIT</button>
+
+      <div class="lang-switcher" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn" data-lang="VN">VN</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn is-active" data-lang="EN">EN</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang="JP">JP</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MAIN JOURNEY: ACT I (90° ZLD COURTYARD) -> ACT II (KOI STREAM) -> ACT III (SANCTUARY)
+       ======================================================================== -->
+  <main id="pageMain" class="page-main">
+    <!-- ACT I: 90° TOP-DOWN 5-STAGE ZLD COMPLEX SET IN KARESANSUI QUARTZ SAND -->
+    <section id="zldHeroSection" class="zld-hero-section" aria-labelledby="heroHeading">
+      <div class="zld-hero-grid">
+        <!-- Left Troweled Sand Column: Narrative + Interactive ZLD Load & Station Telemetry -->
+        <div class="zld-editorial-col sand-calm">
+          <div class="chapter-kicker">
+            <span class="hanko-seal" aria-hidden="true">零</span>
+            <span class="kicker-rule" aria-hidden="true"></span>
+            <span class="kicker-text" data-i18n="heroEyebrow">90° KARESANSUI ZLD COURTYARD • CLICK ANY TAG NAME FOR PROJECTS</span>
+          </div>
+
+          <h1 id="heroHeading" class="hero-serif-title">
+            <span data-i18n="heroTitle1">Zero Liquid Discharge,</span>
+            <em data-i18n="heroTitle2">Living Water Proof.</em>
+          </h1>
+
+          <p class="hero-lead" data-i18n="heroLead">
+            Trace raw industrial effluent across five closed-loop Japanese treatment stages set in raked Shirakawa quartz sand — converging into a living Koi headwaters basin that feeds the stream below.
+          </p>
+
+          <!-- Interactive ZLD Plant Load & Station Telemetry Controller -->
+          <div class="zld-control-card" id="zldControlCard">
+            <div class="load-control-row">
+              <div class="load-label-wrap">
+                <label for="zldLoadRange" class="load-title" data-i18n="loadLabel">Influent Hydraulic &amp; COD Load</label>
+                <span class="load-readout" id="zldLoadReadout">180 m³/h • 100% Nominal</span>
+              </div>
+              <input
+                type="range"
+                id="zldLoadRange"
+                class="zld-range"
+                min="60"
+                max="145"
+                step="5"
+                value="100"
+                aria-label="Simulate ZLD influent hydraulic and COD load"
+              />
+              <div class="load-purity-bar">
+                <span class="purity-dot" aria-hidden="true"></span>
+                <span data-i18n="loadStatus">Headwaters Koi Basin: QCVN Class-A • 98.6% ZLD Recovery • 0.0 m³/d Discharge</span>
+              </div>
+            </div>
+
+            <!-- Live Active / Hovered Station Mass-Balance Inspector -->
+            <div class="station-inspector" id="stationInspector">
+              <div class="inspector-top">
+                <span class="inspector-code" id="inspCode">01</span>
+                <span class="inspector-tag" id="inspTag">WWTP</span>
+                <span class="inspector-sub" id="inspSub">Biological &amp; Clarifier Treatment</span>
+              </div>
+              <div class="inspector-io" id="inspIo">
+                Raw Influent + Filtrate ➔ Clarified Water + Off-Gas + Sludge
+              </div>
+              <p class="inspector-desc" id="inspDesc">
+                Clarifies dark raw industrial effluent (COD 1,250 → 65 mg/L), routing foul off-gas to Scrubber De-odor and excess bio-sludge to Filter Press while receiving recycled press filtrate.
+              </p>
+              <button type="button" class="inspector-jump-btn" id="inspJumpBtn" data-jump-tech="wwtp">
+                <span data-i18n="jumpProjectBtn">View Station Projects in Our Project →</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 90° Architectural Courtyard Slot (Synced 1:1 with #zldCanvas & #worldCanvas) -->
+        <div class="zld-stage-slot" id="zldStageSlot" aria-label="Interactive 5-Stage ZLD Complex">
+          <!-- Clickable Station Tag Name Badges positioned dynamically over each 90° ZLD unit -->
+          <div class="zld-tags-overlay" id="zldTagsOverlay">
+            <button type="button" class="zld-tag-pill" data-station-tag="wwtp" aria-label="WWTP — Filter projects in Our Project">
+              <span class="tag-index">01</span>
+              <span class="tag-name">WWTP</span>
+              <span class="tag-count">3</span>
+              <span class="tag-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button type="button" class="zld-tag-pill" data-station-tag="scrubber" aria-label="Scrubber De-odor — Filter projects in Our Project">
+              <span class="tag-index">02</span>
+              <span class="tag-name">Scrubber De-odor</span>
+              <span class="tag-count">2</span>
+              <span class="tag-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button type="button" class="zld-tag-pill" data-station-tag="filter-press" aria-label="Filter Press — Filter projects in Our Project">
+              <span class="tag-index">03</span>
+              <span class="tag-name">Filter Press</span>
+              <span class="tag-count">2</span>
+              <span class="tag-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button type="button" class="zld-tag-pill" data-station-tag="reclamation" aria-label="Water Reclamation — Filter projects in Our Project">
+              <span class="tag-index">04</span>
+              <span class="tag-name">Water Reclamation</span>
+              <span class="tag-count">3</span>
+              <span class="tag-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button type="button" class="zld-tag-pill" data-station-tag="evaporator" aria-label="Evaporator — Filter projects in Our Project">
+              <span class="tag-index">05</span>
+              <span class="tag-name">Evaporator</span>
+              <span class="tag-count">2</span>
+              <span class="tag-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <!-- Subtle Confluence Headwaters Koi Basin Caption -->
+            <div class="headwaters-label" id="headwatersLabel">
+              <span class="hw-live-dot" aria-hidden="true"></span>
+              <span data-i18n="headwatersBadge">Confluence Living Koi Basin • Permeate + Distillate → Stream Headwaters</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ACT II: S-CURVE KOI STREAM CHAPTERS ON RAKED KARESANSUI SAND TERRACES
+         ====================================================================== -->
+    <div id="streamChapters" class="stream-chapters">
+      <!-- CHAPTER 01: Japanese Heritage & Local Presence (Left Terrace | Stream curves Right) -->
+      <section id="chapterHeritage" class="stream-bend bend-left">
+        <article class="terrace-block sand-calm">
+          <div class="chapter-kicker">
+            <span class="hanko-seal" aria-hidden="true">信頼</span>
+            <span class="kicker-rule" aria-hidden="true"></span>
+            <span class="kicker-text" data-i18n="c1Eyebrow">01 — JAPANESE &amp; LOCAL HERITAGE</span>
+          </div>
+          <h2 class="chapter-serif-title" data-i18n="c1Title">Half a Century of Water Discipline.</h2>
+          <p class="chapter-body" data-i18n="c1Body">
+            Founded in Osaka in 1971 and rooted across Vietnam’s industrial corridors, Goshu Kohsan unites Japanese hydraulic precision, in-house VILAS 361 laboratory verification, and lifecycle O&amp;M accountability.
+          </p>
+          <ul class="hairline-metrics">
+            <li data-i18n="c1M1">1971 Osaka Founding</li>
+            <li data-i18n="c1M2">200+ Vietnam Plants</li>
+            <li data-i18n="c1M3">VILAS 361 Lab</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- CHAPTER 02: Closed-Loop ZLD Mass Balance (Right Terrace | Stream curves Left) -->
+      <section id="chapterCycle" class="stream-bend bend-right">
+        <article class="terrace-block sand-calm">
+          <div class="chapter-kicker">
+            <span class="hanko-seal" aria-hidden="true">循環</span>
+            <span class="kicker-rule" aria-hidden="true"></span>
+            <span class="kicker-text" data-i18n="c2Eyebrow">02 — CLOSED-LOOP ZLD MASS BALANCE</span>
+          </div>
+          <h2 class="chapter-serif-title" data-i18n="c2Title">Every Stream Accounted For.</h2>
+          <p class="chapter-body" data-i18n="c2Body">
+            Nothing leaves unpurified: off-gas washes into clean air, bio-sludge presses into dry cake with recycled filtrate, and membrane brine crystallizes into pure mineral salt and distilled water.
+          </p>
+          <ul class="hairline-metrics">
+            <li data-i18n="c2M1">98.6% Water Reclaimed</li>
+            <li data-i18n="c2M2">36% DS Dry Filter Cake</li>
+            <li data-i18n="c2M3">99.4% Odor Scrubbed</li>
+            <li data-i18n="c2M4">Dry Crystallized Salt</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- CHAPTER 03: Four Core Engineering Solutions (Left Terrace | Stream curves Right) -->
+      <section id="chapterSolutions" class="stream-bend bend-left">
+        <article class="terrace-block sand-calm">
+          <div class="chapter-kicker">
+            <span class="hanko-seal" aria-hidden="true">技術</span>
+            <span class="kicker-rule" aria-hidden="true"></span>
+            <span class="kicker-text" data-i18n="c3Eyebrow">03 — CORE ENGINEERING PILLARS</span>
+          </div>
+          <h2 class="chapter-serif-title" data-i18n="c3Title">Four Capabilities, One Guarantee.</h2>
+          <p class="chapter-body" data-i18n="c3Body">
+            From raw influent audit to long-term biological stability, every plant is engineered, built, chemically tuned, and monitored under a single standard.
+          </p>
+          <ol class="pillar-list">
+            <li><span>01</span> <strong data-i18n="c3P1">Turnkey EPC Water, ZLD &amp; Scrubber Plants</strong></li>
+            <li><span>02</span> <strong data-i18n="c3P2">24/7 Plant Operation &amp; Maintenance (O&amp;M)</strong></li>
+            <li><span>03</span> <strong data-i18n="c3P3">Specialty Membrane &amp; Treatment Chemicals</strong></li>
+            <li><span>04</span> <strong data-i18n="c3P4">VILAS 361 Accredited Environmental Testing</strong></li>
+          </ol>
+        </article>
+      </section>
+
+      <!-- CHAPTER 04: OUR PROJECT — FILTERABLE BY ALL 5 ZLD TAG NAMES (Wide Right Terrace | Stream curves Left) -->
+      <section id="ourProject" class="stream-bend bend-projects" aria-labelledby="ourProjectHeading">
+        <div class="projects-terrace sand-calm">
+          <div class="projects-header-row">
+            <div>
+              <div class="chapter-kicker">
+                <span class="hanko-seal" aria-hidden="true">実績</span>
+                <span class="kicker-rule" aria-hidden="true"></span>
+                <span class="kicker-text" data-i18n="c4Eyebrow">04 — OUR PROJECT</span>
+              </div>
+              <h2 id="ourProjectHeading" class="chapter-serif-title" data-i18n="c4Title">Proven Industrial Installations.</h2>
+              <p class="chapter-body projects-intro" data-i18n="c4Body">
+                Select any ZLD technology tag below — or click a Tag Name directly on the 5-stage ZLD complex above — to inspect representative industrial installations.
+              </p>
+            </div>
+
+            <button type="button" class="back-zld-btn" id="backToZldBtn" data-scroll-to="#zldHeroSection">
+              <span data-i18n="backToZld">↑ Back to ZLD Complex</span>
+            </button>
+          </div>
+
+          <!-- Technology Tag Name Filter Bar (1:1 synced with the 5 ZLD Station Tag Names!) -->
+          <div class="project-filter-bar" id="projectFilterBar" role="tablist" aria-label="Filter projects by ZLD technology">
+            <button type="button" class="filter-chip is-active" role="tab" aria-selected="true" data-filter-tech="all">
+              <span data-i18n="filterAll">All Projects</span>
+              <em class="chip-count">12</em>
+            </button>
+            <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter-tech="wwtp">
+              <span>WWTP</span>
+              <em class="chip-count">3</em>
+            </button>
+            <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter-tech="scrubber">
+              <span>Scrubber De-odor</span>
+              <em class="chip-count">2</em>
+            </button>
+            <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter-tech="filter-press">
+              <span>Filter Press</span>
+              <em class="chip-count">2</em>
+            </button>
+            <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter-tech="reclamation">
+              <span>Water Reclamation</span>
+              <em class="chip-count">3</em>
+            </button>
+            <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter-tech="evaporator">
+              <span>Evaporator</span>
+              <em class="chip-count">2</em>
+            </button>
+          </div>
+
+          <!-- Dynamic Project Cards Grid populated from PROJECT_CATALOG -->
+          <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 05: Signature R&D & Living Bio-Assay (Left Terrace | Stream curves Right into Sanctuary) -->
+      <section id="chapterInsights" class="stream-bend bend-left">
+        <article class="terrace-block sand-calm">
+          <div class="chapter-kicker">
+            <span class="hanko-seal" aria-hidden="true">知見</span>
+            <span class="kicker-rule" aria-hidden="true"></span>
+            <span class="kicker-text" data-i18n="c5Eyebrow">05 — SIGNATURE R&amp;D &amp; BIO-ASSAY</span>
+          </div>
+          <h2 class="chapter-serif-title" data-i18n="c5Title">Physics Verified by Living Biology.</h2>
+          <p class="chapter-body" data-i18n="c5Body">
+            Instrumentation reads parts per million; Japanese Nishikigoi verify whole-ecosystem harmony in real time. Tap the water surface anywhere along the stream or sanctuary pond to interact.
+          </p>
+        </article>
+      </section>
+    </div>
+
+    <!-- ======================================================================
+         ACT III: FULL-BLEED MOSSY KOI SANCTUARY POND UNDER BAMBOO SHADOWS
+         ====================================================================== -->
+    <section id="sanctuarySection" class="sanctuary-section" aria-labelledby="sanctuaryHeading">
+      <div class="sanctuary-arrival">
+        <div class="chapter-kicker kicker-light">
+          <span class="hanko-seal" aria-hidden="true">錦鯉</span>
+          <span class="kicker-rule" aria-hidden="true"></span>
+          <span class="kicker-text" data-i18n="sancEyebrow">THE LIVING BIO-INDICATOR • BAMBOO &amp; MOSS SANCTUARY</span>
+        </div>
+
+        <h2 id="sanctuaryHeading" class="sanctuary-serif-title" data-i18n="sancTitle">
+          Where Reclaimed Water Becomes Life.
+        </h2>
+
+        <p class="sanctuary-sub" data-i18n="sancBody">
+          Touch the pond water to release golden bio-nutrients and gather the Koi beneath the bamboo canopy.
+        </p>
+
+        <div class="sanctuary-portals">
+          <button type="button" class="portal-btn portal-primary" data-open-modal="audit">
+            <strong data-i18n="ctaSurvey">Book Water Quality Survey &amp; Audit</strong>
+            <small data-i18n="ctaSurveySub">For Operating Factories</small>
+          </button>
+
+          <button type="button" class="portal-btn portal-secondary" data-open-modal="rfp">
+            <strong data-i18n="ctaRfp">Submit RFP / Technical Proposal</strong>
+            <small data-i18n="ctaRfpSub">For EPC &amp; New Projects</small>
+          </button>
+        </div>
+      </div>
+
+      <button type="button" class="sanctuary-top-btn" data-scroll-to="#top" aria-label="Return to ZLD Headwaters">
+        ↑
+      </button>
+    </section>
+  </main>
+
+  <!-- Floating Quick-Return Pill when jumped to Our Project via a ZLD Tag Name -->
+  <button type="button" class="floating-zld-return" id="floatingZldReturn" hidden>
+    <span data-i18n="backToZld">↑ Back to ZLD Complex</span>
+  </button>
+
+  <!-- ========================================================================
+       DUAL-MODE IN-PAGE B2B ENTERPRISE CONSULTATION MODAL (SURVEY vs. RFP)
+       ======================================================================== -->
+  <div class="modal-backdrop" id="b2bModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div class="modal-mode-tabs">
+          <button type="button" class="modal-tab is-active" data-modal-mode="audit">Water Survey &amp; Audit</button>
+          <button type="button" class="modal-tab" data-modal-mode="rfp">RFP / Technical Proposal</button>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close dialog">✕</button>
+      </div>
+
+      <h3 id="modalTitle" class="modal-title">Industrial Water Quality Survey &amp; ZLD Audit</h3>
+      <p id="modalContextNote" class="modal-note">
+        Goshu Kohsan engineering &amp; VILAS 361 laboratory specialists will review your influent profile and respond within 1 business day.
+      </p>
+
+      <form id="b2bForm" class="modal-form">
+        <div class="form-row">
+          <label>
+            <span>Company / Industrial Park *</span>
+            <input type="text" name="company" required placeholder="e.g., Manufacturing Plant — Thang Long II IP" />
+          </label>
+          <label>
+            <span>Target Technology / Scope</span>
+            <select name="technology" id="modalTechSelect">
+              <option value="Full 5-Stage ZLD Complex">Full 5-Stage ZLD Complex</option>
+              <option value="WWTP">01 · WWTP (Biological &amp; Clarifier)</option>
+              <option value="Scrubber De-odor">02 · Scrubber De-odor</option>
+              <option value="Filter Press">03 · Filter Press (Sludge Dewatering)</option>
+              <option value="Water Reclamation">04 · Water Reclamation (UF / RO)</option>
+              <option value="Evaporator">05 · Evaporator (MVR Brine Crystallizer)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span>Contact Engineer / Manager *</span>
+            <input type="text" name="contact" required placeholder="Full name &amp; title" />
+          </label>
+          <label>
+            <span>Work Email or Phone *</span>
+            <input type="text" name="email" required placeholder="engineer@company.com" />
+          </label>
+        </div>
+
+        <label class="form-full">
+          <span>Design Flow (m³/day), COD/TDS Profile or Reference Project Note</span>
+          <textarea name="notes" id="modalNotes" rows="3" placeholder="e.g., 2,400 m³/day influent, target 90%+ water reuse &amp; zero liquid discharge..."></textarea>
+        </label>
+
+        <div class="modal-actions">
+          <button type="submit" class="modal-submit-btn" id="modalSubmitBtn">Submit Engineering Request →</button>
+        </div>
+        <p class="form-feedback" id="formFeedback" hidden></p>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
