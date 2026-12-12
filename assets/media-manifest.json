@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "description": "Drop influent.mp4 and koi-purified.mp4 into ./assets/ and set their paths below (or pass ?video=1) to switch instantly to live high-speed video textures while preserving all WebGL2 optical membrane refraction and ripple physics.",
+  "sources": {
+    "influent": {
+      "videoSrc": null,
+      "recommendedVideoPath": "./assets/influent.mp4",
+      "plateSrc": "./assets/influent-plate.jpg"
+    },
+    "purified": {
+      "videoSrc": null,
+      "recommendedVideoPath": "./assets/koi-purified.mp4",
+      "plateSrc": "./assets/koi-purified-plate.jpg"
+    }
+  }
+}

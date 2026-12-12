@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GOSHU KOHSAN — THE KOI PROOF | Japanese Water Engineering</title>
+
+  <!-- Preload Full-Frame High-Resolution Photographic Clean Plates -->
+  <link rel="preload" as="image" href="./assets/influent-plate.jpg" />
+  <link rel="preload" as="image" href="./assets/koi-purified-plate.jpg" />
+
+  <!-- Editorial & Industrial Condensed Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="stage-root" id="stageRoot">
+    <!-- Full-Screen 60fps WebGL2 Split-Reality Optical Membrane & Water Canvas -->
+    <canvas class="membrane-canvas" id="membraneCanvas" aria-hidden="true"></canvas>
+
+    <!-- 1. Floating Frosted-Glass Top Header -->
+    <header class="top-header">
+      <a href="#top" class="brand-lockup" onclick="event.preventDefault()">
+        <span class="brand-title">GOSHU KOHSAN</span>
+        <span class="brand-subtitle" id="brandSubtitle">JAPANESE WATER ENGINEERING • EST. 1971</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#epc" class="nav-link" onclick="event.preventDefault()">EPC PLANTS</a>
+        <span class="nav-dot" aria-hidden="true">•</span>
+        <a href="#om" class="nav-link" onclick="event.preventDefault()">O&amp;M</a>
+        <span class="nav-dot" aria-hidden="true">•</span>
+        <a href="#chemicals" class="nav-link" onclick="event.preventDefault()">CHEMICALS</a>
+        <span class="nav-dot" aria-hidden="true">•</span>
+        <a href="#lab" class="nav-link" onclick="event.preventDefault()">VILAS 361 LAB</a>
+        <span class="nav-dot" aria-hidden="true">•</span>
+        <a href="#sustainability" class="nav-link" onclick="event.preventDefault()">SUSTAINABILITY</a>
+        <span class="nav-dot" aria-hidden="true">•</span>
+        <a href="#about" class="nav-link" onclick="event.preventDefault()">ABOUT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-audit" id="requestAuditBtn">REQUEST AUDIT</button>
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn" data-lang="VN">VN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn is-active" data-lang="EN">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="JP">JP</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. Left Floating Hero Copy -->
+    <section class="hero-copy" aria-labelledby="heroHeadline">
+      <div class="eyebrow-pill">
+        <span id="eyebrowLeft">DRAG MEMBRANE TO PURIFY</span>
+        <span class="eyebrow-dot" aria-hidden="true">•</span>
+        <span id="eyebrowRight">QCVN CLASS-A PROOF</span>
+      </div>
+
+      <h1 class="hero-headline" id="heroHeadline">
+        <span>FROM INDUSTRIAL</span>
+        <span>EFFLUENT</span>
+        <span>TO LIVING WATER.</span>
+      </h1>
+
+      <p class="hero-subtitle" id="heroSubtitle">
+        <span>Japanese engineering closed-loop water reclamation</span>
+        <span>for industrial ecosystems</span>
+      </p>
+    </section>
+
+    <!-- 3. Draggable Optical Membrane Interactive Track & Frosted Glass Lens Handle -->
+    <div class="membrane-guide" id="membraneGuide">
+      <button
+        type="button"
+        class="membrane-knob"
+        id="membraneKnob"
+        role="slider"
+        aria-label="Drag optical membrane to purify industrial effluent"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="50"
+      >
+        <span class="knob-inner-disc">
+          <span class="knob-drag-row">
+            <svg class="knob-chevron" viewBox="0 0 10 14" aria-hidden="true">
+              <polyline points="7.5,2 2.5,7 7.5,12" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="knob-title" id="knobTitle">DRAG</span>
+            <svg class="knob-chevron" viewBox="0 0 10 14" aria-hidden="true">
+              <polyline points="2.5,2 7.5,7 2.5,12" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="knob-sub" id="knobSub">
+            <span>DRAG MEMBRANE</span>
+            <span>TO PURIFY</span>
+          </span>
+        </span>
+      </button>
+    </div>
+
+    <!-- 4. Floating Frosted-Glass Technical Telemetry Bar -->
+    <footer class="bottom-specs" aria-label="Water Reclamation Telemetry">
+      <div class="spec-left">
+        <strong>BEFORE: RAW INDUSTRIAL INFLUENT</strong>
+        <span class="spec-sep">//</span>
+        COD: 1,200 mg/L
+        <span class="spec-dot">•</span>
+        TSS: 450 mg/L
+      </div>
+
+      <button type="button" class="spec-center-pill" id="reclaimBtn" title="Purify across membrane">
+        <svg class="spec-arrow-icon" viewBox="0 0 14 10" aria-hidden="true">
+          <line x1="1" y1="5" x2="12" y2="5" stroke-linecap="round" />
+          <polyline points="8.5,1.5 12.2,5 8.5,8.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span id="reclaimLabel">MEMBRANE RECLAMATION</span>
+        <svg class="spec-arrow-icon" viewBox="0 0 14 10" aria-hidden="true">
+          <line x1="1" y1="5" x2="12" y2="5" stroke-linecap="round" />
+          <polyline points="8.5,1.5 12.2,5 8.5,8.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <div class="spec-right">
+        <div class="spec-right-primary">
+          <strong>AFTER: PURIFIED DISCHARGE</strong>
+          <span class="spec-sep">//</span>
+          COD: 12 mg/L
+          <span class="spec-dot">•</span>
+          Bio-Indicator: <span class="spec-semi">Living Koi Pond</span>
+          <span class="spec-dot">•</span>
+          <span class="spec-semi">QCVN 40 CLASS-A</span>
+        </div>
+        <div class="spec-right-secondary">
+          RECOVERY: 98.4% • ZERO LIQUID DISCHARGE • REAL-TIME BIO-ASSAY
+        </div>
+      </div>
+    </footer>
+
+    <!-- In-Viewport Dismissible Audit Modal (Hidden at rest, zero vertical scroll) -->
+    <div class="audit-modal-backdrop" id="auditModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="auditModalTitle">
+      <div class="audit-modal">
+        <div class="audit-modal-header">
+          <div>
+            <div class="audit-modal-kicker">GOSHU KOHSAN • VILAS 361 LAB</div>
+            <h2 class="audit-modal-title" id="auditModalTitle">REQUEST WATER RECLAMATION AUDIT</h2>
+          </div>
+          <button type="button" class="audit-close" id="auditModalClose" aria-label="Close modal">×</button>
+        </div>
+        <form class="audit-form" id="auditForm">
+          <input class="audit-input" type="text" required placeholder="Industrial Facility / Park Name" />
+          <input class="audit-input" type="email" required placeholder="Corporate Engineering Email" />
+          <input class="audit-input" type="text" placeholder="Daily Effluent Flow (m³/day) & Current COD" />
+          <button type="submit" class="audit-submit">SUBMIT WATER AUDIT REQUEST</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
